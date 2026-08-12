@@ -1,0 +1,77 @@
+[
+  {
+    "id": "1",
+    "fullName": "Demo Student1",
+    "lastName": "Student1",
+    "iepDue": "11/06/2024",
+    "evalDue": "03/25/2020",
+    "collaborators": [
+      "A",
+      "B"
+    ],
+    "serviceTime": "OT - 30mins/Wk",
+    "school": "Demo School 1"
+  },
+  {
+    "id": "2",
+    "fullName": "Demo Student2",
+    "lastName": "Student2",
+    "iepDue": "03/02/2020",
+    "evalDue": "02/26/2020",
+    "collaborators": [
+      "J",
+      "S"
+    ],
+    "serviceTime": "OT - 30mins/Wk",
+    "school": "Demo School 2"
+  },
+  {
+    "id": "3",
+    "fullName": "Max Planck",
+    "lastName": "Planck",
+    "iepDue": "09/06/2024",
+    "evalDue": "-",
+    "collaborators": [
+      "M"
+    ],
+    "serviceTime": "30 Mins/Week",
+    "school": "Demo School 1"
+  },
+  {
+    "id": "4",
+    "fullName": "Albert Einstein",
+    "lastName": "Einstein",
+    "iepDue": "05/19/2024",
+    "evalDue": "-",
+    "collaborators": [
+      "A",
+      "E"
+    ],
+    "serviceTime": "0",
+    "school": "Demo School 2"
+  },
+  {
+    "id": "5",
+    "fullName": "Tim Berners",
+    "lastName": "Berners",
+    "iepDue": "09/19/2024",
+    "evalDue": "-",
+    "collaborators": [
+      "T"
+    ],
+    "serviceTime": "0",
+    "school": "Demo School 1"
+  },
+  {
+    "id": "1786549658674",
+    "fullName": "Akshay ",
+    "lastName": "Wagh ",
+    "iepDue": "12/01/2026",
+    "evalDue": "05/15/2026",
+    "collaborators": [
+      "A"
+    ],
+    "serviceTime": "30 Mins/Wk",
+    "school": "RR"
+  }
+]
